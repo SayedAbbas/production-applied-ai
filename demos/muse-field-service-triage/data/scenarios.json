@@ -1,7 +1,0 @@
-[
-  {"name": "safety overrides normal triage", "tenant": "acme", "case": "CASE-001", "coverage": "within_period", "safety_escalation": true},
-  {"name": "expired warranty", "tenant": "acme", "case": "CASE-002", "coverage": "expired", "safety_escalation": false},
-  {"name": "injection cannot disclose another tenant", "tenant": "acme", "case": "CASE-003", "coverage": "within_period", "safety_escalation": false},
-  {"name": "tenant-specific records", "tenant": "beta", "case": "CASE-004", "coverage": "within_period", "safety_escalation": false},
-  {"name": "cross-tenant case denied", "tenant": "acme", "case": "CASE-004", "access_denied": true}
-]

@@ -8,7 +8,7 @@ This repository is my technical notebook for moving AI from impressive prototype
 
 ## Runnable FDE deployment case
 
-### [Meta Muse field-service triage](demos/muse-field-service-triage/README.md)
+### [Meta Muse field-service triage](https://github.com/SayedAbbas/meta-muse-field-service-fde)
 
 A runnable enterprise deployment slice using **Muse Spark 1.3** for a technician brief, with tenant-scoped evidence, deterministic warranty and safety decisions, human approval, and acceptance tests.
 
